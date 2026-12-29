@@ -1,0 +1,10 @@
+{
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "base_url": "http://127.0.0.1:18080",
+  "docs": 40,
+  "empty_skills": 0,
+  "parse_or_request_errors": 0,
+  "scope": "annotation sample only (model-scale comparison)",
+  "started_at": "2026-12-28T03:23:11+00:00",
+  "finished_at": "2026-12-28T03:25:22+00:00"
+}

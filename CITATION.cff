@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "CyberJobs LLM Lab: 网络安全岗位 JD 数据集、本地大模型抽取评测与 SOC 学习路径"
+message: "If you use this repository, please cite it and the original data source (NCSS)."
+type: dataset
+authors:
+  - name: "CyberJobs LLM Lab contributors"
+version: "1.0.0"
+date-released: "2026-12-27"
+license: "MIT"
+repository-code: "https://github.com/vvso1/cyberjobs-llm-lab"
+keywords:
+  - cybersecurity jobs
+  - large language models
+  - Qwen
+  - local inference
+  - information extraction
+  - SOC

@@ -1,0 +1,15 @@
+# local/raw material — never publish employer-identifying data
+data/private/
+data/raw/
+models/
+vendor/
+work/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "started_at": "2026-12-28T03:20:09+00:00",
+  "finished_at": "2026-12-28T03:31:41+00:00",
+  "model": "qwen2.5-3b-instruct-q4_k_m",
+  "base_url": "http://127.0.0.1:18081",
+  "docs": 203,
+  "empty_skills": 6,
+  "parse_or_request_errors": 0,
+  "done_cached_before_run": 0
+}

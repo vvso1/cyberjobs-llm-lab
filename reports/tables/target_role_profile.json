@@ -1,0 +1,114 @@
+{
+  "docs": 24,
+  "degree": {
+    "本科及以上": 11,
+    "不限": 7,
+    "硕士及以上": 3,
+    "专科及以上": 3
+  },
+  "experience": {
+    "未说明": 17,
+    "0年": 6,
+    "3年": 1
+  },
+  "certifications": [
+    [
+      "CISP",
+      2
+    ],
+    [
+      "NISP",
+      1
+    ],
+    [
+      "CISP-PTE",
+      1
+    ],
+    [
+      "SECURITY+",
+      1
+    ],
+    [
+      "CCNP",
+      1
+    ],
+    [
+      "HCIP",
+      1
+    ],
+    [
+      "信息安全工程师",
+      1
+    ],
+    [
+      "软考",
+      1
+    ]
+  ],
+  "shift_work_docs": 5,
+  "shift_work_pct": 20.8,
+  "ai_text_pct": 4.2,
+  "internship_pct": 12.5,
+  "top_skills": [
+    {
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "docs": 14,
+      "pct": 58.3
+    },
+    {
+      "skill_id": "S06",
+      "skill": "日志/流量分析",
+      "docs": 12,
+      "pct": 50.0
+    },
+    {
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "docs": 12,
+      "pct": 50.0
+    },
+    {
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "docs": 11,
+      "pct": 45.8
+    },
+    {
+      "skill_id": "S07",
+      "skill": "应急响应/事件处置",
+      "docs": 9,
+      "pct": 37.5
+    },
+    {
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "docs": 7,
+      "pct": 29.2
+    },
+    {
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "docs": 6,
+      "pct": 25.0
+    },
+    {
+      "skill_id": "S08",
+      "skill": "威胁情报/样本分析",
+      "docs": 5,
+      "pct": 20.8
+    },
+    {
+      "skill_id": "S05",
+      "skill": "安全运营/SOC",
+      "docs": 5,
+      "pct": 20.8
+    },
+    {
+      "skill_id": "S02",
+      "skill": "漏洞挖掘/利用",
+      "docs": 5,
+      "pct": 20.8
+    }
+  ]
+}

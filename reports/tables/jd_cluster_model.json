@@ -1,0 +1,66 @@
+{
+  "k": 3,
+  "silhouette": 0.118,
+  "candidates": [
+    {
+      "k": 3,
+      "silhouette": 0.118,
+      "sizes": [
+        64,
+        78,
+        61
+      ],
+      "valid": true
+    },
+    {
+      "k": 4,
+      "silhouette": 0.113,
+      "sizes": [
+        58,
+        28,
+        61,
+        56
+      ],
+      "valid": true
+    },
+    {
+      "k": 5,
+      "silhouette": 0.116,
+      "sizes": [
+        28,
+        24,
+        65,
+        44,
+        42
+      ],
+      "valid": true
+    },
+    {
+      "k": 6,
+      "silhouette": 0.112,
+      "sizes": [
+        32,
+        38,
+        39,
+        30,
+        23,
+        41
+      ],
+      "valid": true
+    },
+    {
+      "k": 7,
+      "silhouette": 0.117,
+      "sizes": [
+        31,
+        31,
+        22,
+        20,
+        32,
+        32,
+        35
+      ],
+      "valid": true
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "started_at": "2026-12-28T03:18:49+00:00",
+  "finished_at": "2026-12-28T03:18:53+00:00",
+  "keywords": {
+    "网络安全": {
+      "track": "security",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 88
+    },
+    "信息安全": {
+      "track": "security",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 43
+    },
+    "渗透测试": {
+      "track": "security",
+      "pages": 3,
+      "raw_items": 52,
+      "matched": 43
+    },
+    "安全运营": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 17,
+      "matched": 13
+    },
+    "安全开发": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 20,
+      "matched": 19
+    },
+    "安全研究": {
+      "track": "security",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 22
+    },
+    "安全运维": {
+      "track": "security",
+      "pages": 3,
+      "raw_items": 46,
+      "matched": 30
+    },
+    "安全服务": {
+      "track": "security",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 26
+    },
+    "等保测评": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 1,
+      "matched": 1
+    },
+    "安全评估": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 6,
+      "matched": 5
+    },
+    "数据安全": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 11,
+      "matched": 8
+    },
+    "云安全": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 4,
+      "matched": 2
+    },
+    "漏洞挖掘": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 2,
+      "matched": 2
+    },
+    "应用安全": {
+      "track": "security",
+      "pages": 0,
+      "raw_items": 0,
+      "matched": 0
+    },
+    "安全架构": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 3,
+      "matched": 3
+    },
+    "网络空间安全": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 4,
+      "matched": 3
+    },
+    "安全工程师": {
+      "track": "security",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 78
+    },
+    "安全分析": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 4,
+      "matched": 3
+    },
+    "威胁情报": {
+      "track": "security",
+      "pages": 0,
+      "raw_items": 0,
+      "matched": 0
+    },
+    "大模型安全": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 2,
+      "matched": 2
+    },
+    "安全测试工程师": {
+      "track": "security",
+      "pages": 2,
+      "raw_items": 34,
+      "matched": 31
+    },
+    "安全运营工程师": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 7,
+      "matched": 0
+    },
+    "安全研发工程师": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 6,
+      "matched": 0
+    },
+    "安全服务工程师": {
+      "track": "security",
+      "pages": 3,
+      "raw_items": 44,
+      "matched": 21
+    },
+    "安全技术工程师": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 16,
+      "matched": 10
+    },
+    "数据安全工程师": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 5,
+      "matched": 4
+    },
+    "云安全工程师": {
+      "track": "security",
+      "pages": 0,
+      "raw_items": 0,
+      "matched": 0
+    },
+    "安全管理员": {
+      "track": "security",
+      "pages": 3,
+      "raw_items": 57,
+      "matched": 46
+    },
+    "安全专家": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 3,
+      "matched": 2
+    },
+    "安全顾问": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 3,
+      "matched": 2
+    },
+    "等保测评师": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 2,
+      "matched": 0
+    },
+    "渗透测试工程师": {
+      "track": "security",
+      "pages": 2,
+      "raw_items": 39,
+      "matched": 0
+    },
+    "漏洞挖掘工程师": {
+      "track": "security",
+      "pages": 0,
+      "raw_items": 0,
+      "matched": 0
+    },
+    "安全研究员": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 11,
+      "matched": 5
+    },
+    "信息安全工程师": {
+      "track": "security",
+      "pages": 5,
+      "raw_items": 91,
+      "matched": 75
+    },
+    "网络安全工程师": {
+      "track": "security",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 75
+    },
+    "AI安全工程师": {
+      "track": "security",
+      "pages": 1,
+      "raw_items": 3,
+      "matched": 3
+    },
+    "安全架构师": {
+      "track": "security",
+      "pages": 0,
+      "raw_items": 0,
+      "matched": 0
+    },
+    "安全": {
+      "track": "security",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 0
+    },
+    "网络工程师": {
+      "track": "network",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 100
+    },
+    "网络运维工程师": {
+      "track": "network",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 2
+    },
+    "网络规划工程师": {
+      "track": "network",
+      "pages": 5,
+      "raw_items": 100,
+      "matched": 0
+    },
+    "网络管理员": {
+      "track": "network",
+      "pages": 3,
+      "raw_items": 60,
+      "matched": 60
+    },
+    "网络技术支持": {
+      "track": "network",
+      "pages": 0,
+      "raw_items": 0,
+      "matched": 0
+    },
+    "网络实施工程师": {
+      "track": "network",
+      "pages": 0,
+      "raw_items": 0,
+      "matched": 0
+    }
+  },
+  "unique_candidates": 827,
+  "track_counts": {
+    "security": 665,
+    "network": 162
+  },
+  "targets": {
+    "security": 760,
+    "network": 160
+  },
+  "search_scope": "public NCSS index, title-filtered, no login, no CAPTCHA workaround"
+}

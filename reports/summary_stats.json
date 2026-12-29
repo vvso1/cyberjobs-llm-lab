@@ -1,0 +1,1144 @@
+{
+  "generated_at": "2026-12-29T12:30:03+00:00",
+  "docs": 203,
+  "tracks": {
+    "security": 188,
+    "network": 15
+  },
+  "date_min": "2026-08-12",
+  "date_max": "2026-12-27",
+  "description_chars_median": 338,
+  "degree": {
+    "本科及以上": 122,
+    "硕士及以上": 34,
+    "不限": 23,
+    "专科及以上": 22,
+    "博士及以上": 2
+  },
+  "internship_pct": 16.7,
+  "salary_median_by_track": {
+    "network": 6.5,
+    "security": 9.0
+  },
+  "salary_summary": {
+    "criterion": "salary_mid_k > 1 (K/month); raw fields remain in data/clean",
+    "count": 144,
+    "median": 8.5
+  },
+  "llm_role_distribution": {
+    "安全运营/SOC": 66,
+    "渗透测试/红队": 35,
+    "网络工程/网络运维": 28,
+    "安全运维/系统运维": 27,
+    "安全研发/应用安全": 19,
+    "其他": 13,
+    "AI安全": 6,
+    "安全测试/测评": 3,
+    "数据安全/隐私": 3,
+    "安全咨询/售前": 2,
+    "安全研究/漏洞": 1
+  },
+  "title_role_distribution": {
+    "其他": 88,
+    "安全运维/系统运维": 27,
+    "渗透测试/红队": 19,
+    "网络工程/网络运维": 15,
+    "安全运营/SOC": 10,
+    "AI安全": 9,
+    "安全研发/应用安全": 9,
+    "安全测试/测评": 7,
+    "数据安全/隐私": 6,
+    "安全研究/漏洞": 5,
+    "安全合规/等保": 4,
+    "安全咨询/售前": 3,
+    "云安全": 1
+  },
+  "llm_skills_per_doc_mean": 4.44,
+  "ai_text_signal_pct": 14.3,
+  "ai_model_pct": 16.7,
+  "skill_top10": [
+    {
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "llm_docs": 81,
+      "llm_pct": 39.9
+    },
+    {
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "llm_docs": 78,
+      "llm_pct": 38.4
+    },
+    {
+      "skill_id": "S06",
+      "skill": "日志/流量分析",
+      "llm_docs": 75,
+      "llm_pct": 36.9
+    },
+    {
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "llm_docs": 71,
+      "llm_pct": 35.0
+    },
+    {
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "llm_docs": 68,
+      "llm_pct": 33.5
+    },
+    {
+      "skill_id": "S01",
+      "skill": "渗透测试/红队",
+      "llm_docs": 66,
+      "llm_pct": 32.5
+    },
+    {
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "llm_docs": 65,
+      "llm_pct": 32.0
+    },
+    {
+      "skill_id": "S02",
+      "skill": "漏洞挖掘/利用",
+      "llm_docs": 56,
+      "llm_pct": 27.6
+    },
+    {
+      "skill_id": "S07",
+      "skill": "应急响应/事件处置",
+      "llm_docs": 47,
+      "llm_pct": 23.2
+    },
+    {
+      "skill_id": "S03",
+      "skill": "代码审计",
+      "llm_docs": 44,
+      "llm_pct": 21.7
+    }
+  ],
+  "role_top_skills": [
+    {
+      "role": "AI安全",
+      "docs": 6,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 6,
+      "pct": 100.0
+    },
+    {
+      "role": "AI安全",
+      "docs": 6,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 5,
+      "pct": 83.3
+    },
+    {
+      "role": "AI安全",
+      "docs": 6,
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "count": 5,
+      "pct": 83.3
+    },
+    {
+      "role": "AI安全",
+      "docs": 6,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 4,
+      "pct": 66.7
+    },
+    {
+      "role": "AI安全",
+      "docs": 6,
+      "skill_id": "S26",
+      "skill": "AI/大模型安全",
+      "count": 4,
+      "pct": 66.7
+    },
+    {
+      "role": "AI安全",
+      "docs": 6,
+      "skill_id": "S23",
+      "skill": "Java/Go/C/C++ 等开发",
+      "count": 4,
+      "pct": 66.7
+    },
+    {
+      "role": "AI安全",
+      "docs": 6,
+      "skill_id": "S08",
+      "skill": "威胁情报/样本分析",
+      "count": 3,
+      "pct": 50.0
+    },
+    {
+      "role": "AI安全",
+      "docs": 6,
+      "skill_id": "S24",
+      "skill": "数据库/SQL",
+      "count": 2,
+      "pct": 33.3
+    },
+    {
+      "role": "其他",
+      "docs": 13,
+      "skill_id": "S26",
+      "skill": "AI/大模型安全",
+      "count": 7,
+      "pct": 53.8
+    },
+    {
+      "role": "其他",
+      "docs": 13,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 6,
+      "pct": 46.2
+    },
+    {
+      "role": "其他",
+      "docs": 13,
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "count": 5,
+      "pct": 38.5
+    },
+    {
+      "role": "其他",
+      "docs": 13,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 4,
+      "pct": 30.8
+    },
+    {
+      "role": "其他",
+      "docs": 13,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 4,
+      "pct": 30.8
+    },
+    {
+      "role": "其他",
+      "docs": 13,
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "count": 4,
+      "pct": 30.8
+    },
+    {
+      "role": "其他",
+      "docs": 13,
+      "skill_id": "S02",
+      "skill": "漏洞挖掘/利用",
+      "count": 2,
+      "pct": 15.4
+    },
+    {
+      "role": "其他",
+      "docs": 13,
+      "skill_id": "S01",
+      "skill": "渗透测试/红队",
+      "count": 2,
+      "pct": 15.4
+    },
+    {
+      "role": "安全咨询/售前",
+      "docs": 2,
+      "skill_id": "S26",
+      "skill": "AI/大模型安全",
+      "count": 1,
+      "pct": 50.0
+    },
+    {
+      "role": "安全咨询/售前",
+      "docs": 2,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 1,
+      "pct": 50.0
+    },
+    {
+      "role": "安全咨询/售前",
+      "docs": 2,
+      "skill_id": "S24",
+      "skill": "数据库/SQL",
+      "count": 1,
+      "pct": 50.0
+    },
+    {
+      "role": "安全咨询/售前",
+      "docs": 2,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 1,
+      "pct": 50.0
+    },
+    {
+      "role": "安全咨询/售前",
+      "docs": 2,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 1,
+      "pct": 50.0
+    },
+    {
+      "role": "安全咨询/售前",
+      "docs": 2,
+      "skill_id": "S23",
+      "skill": "Java/Go/C/C++ 等开发",
+      "count": 1,
+      "pct": 50.0
+    },
+    {
+      "role": "安全咨询/售前",
+      "docs": 2,
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "count": 1,
+      "pct": 50.0
+    },
+    {
+      "role": "安全咨询/售前",
+      "docs": 2,
+      "skill_id": "S08",
+      "skill": "威胁情报/样本分析",
+      "count": 1,
+      "pct": 50.0
+    },
+    {
+      "role": "安全测试/测评",
+      "docs": 3,
+      "skill_id": "S03",
+      "skill": "代码审计",
+      "count": 2,
+      "pct": 66.7
+    },
+    {
+      "role": "安全测试/测评",
+      "docs": 3,
+      "skill_id": "S12",
+      "skill": "应用安全/SDL",
+      "count": 2,
+      "pct": 66.7
+    },
+    {
+      "role": "安全测试/测评",
+      "docs": 3,
+      "skill_id": "S13",
+      "skill": "Web安全",
+      "count": 2,
+      "pct": 66.7
+    },
+    {
+      "role": "安全测试/测评",
+      "docs": 3,
+      "skill_id": "S08",
+      "skill": "威胁情报/样本分析",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "安全测试/测评",
+      "docs": 3,
+      "skill_id": "S24",
+      "skill": "数据库/SQL",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "安全测试/测评",
+      "docs": 3,
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "安全测试/测评",
+      "docs": 3,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "安全测试/测评",
+      "docs": 3,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "安全研发/应用安全",
+      "docs": 19,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 15,
+      "pct": 78.9
+    },
+    {
+      "role": "安全研发/应用安全",
+      "docs": 19,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 14,
+      "pct": 73.7
+    },
+    {
+      "role": "安全研发/应用安全",
+      "docs": 19,
+      "skill_id": "S26",
+      "skill": "AI/大模型安全",
+      "count": 10,
+      "pct": 52.6
+    },
+    {
+      "role": "安全研发/应用安全",
+      "docs": 19,
+      "skill_id": "S23",
+      "skill": "Java/Go/C/C++ 等开发",
+      "count": 9,
+      "pct": 47.4
+    },
+    {
+      "role": "安全研发/应用安全",
+      "docs": 19,
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "count": 8,
+      "pct": 42.1
+    },
+    {
+      "role": "安全研发/应用安全",
+      "docs": 19,
+      "skill_id": "S13",
+      "skill": "Web安全",
+      "count": 5,
+      "pct": 26.3
+    },
+    {
+      "role": "安全研发/应用安全",
+      "docs": 19,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 5,
+      "pct": 26.3
+    },
+    {
+      "role": "安全研发/应用安全",
+      "docs": 19,
+      "skill_id": "S08",
+      "skill": "威胁情报/样本分析",
+      "count": 4,
+      "pct": 21.1
+    },
+    {
+      "role": "安全研究/漏洞",
+      "docs": 1,
+      "skill_id": "S02",
+      "skill": "漏洞挖掘/利用",
+      "count": 1,
+      "pct": 100.0
+    },
+    {
+      "role": "安全研究/漏洞",
+      "docs": 1,
+      "skill_id": "S03",
+      "skill": "代码审计",
+      "count": 1,
+      "pct": 100.0
+    },
+    {
+      "role": "安全研究/漏洞",
+      "docs": 1,
+      "skill_id": "S06",
+      "skill": "日志/流量分析",
+      "count": 1,
+      "pct": 100.0
+    },
+    {
+      "role": "安全研究/漏洞",
+      "docs": 1,
+      "skill_id": "S11",
+      "skill": "安全测试/测评",
+      "count": 1,
+      "pct": 100.0
+    },
+    {
+      "role": "安全研究/漏洞",
+      "docs": 1,
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "count": 1,
+      "pct": 100.0
+    },
+    {
+      "role": "安全研究/漏洞",
+      "docs": 1,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 1,
+      "pct": 100.0
+    },
+    {
+      "role": "安全运维/系统运维",
+      "docs": 27,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 17,
+      "pct": 63.0
+    },
+    {
+      "role": "安全运维/系统运维",
+      "docs": 27,
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "count": 15,
+      "pct": 55.6
+    },
+    {
+      "role": "安全运维/系统运维",
+      "docs": 27,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 14,
+      "pct": 51.9
+    },
+    {
+      "role": "安全运维/系统运维",
+      "docs": 27,
+      "skill_id": "S06",
+      "skill": "日志/流量分析",
+      "count": 10,
+      "pct": 37.0
+    },
+    {
+      "role": "安全运维/系统运维",
+      "docs": 27,
+      "skill_id": "S09",
+      "skill": "安全设备运营",
+      "count": 7,
+      "pct": 25.9
+    },
+    {
+      "role": "安全运维/系统运维",
+      "docs": 27,
+      "skill_id": "S02",
+      "skill": "漏洞挖掘/利用",
+      "count": 7,
+      "pct": 25.9
+    },
+    {
+      "role": "安全运维/系统运维",
+      "docs": 27,
+      "skill_id": "S01",
+      "skill": "渗透测试/红队",
+      "count": 7,
+      "pct": 25.9
+    },
+    {
+      "role": "安全运维/系统运维",
+      "docs": 27,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 6,
+      "pct": 22.2
+    },
+    {
+      "role": "安全运营/SOC",
+      "docs": 66,
+      "skill_id": "S06",
+      "skill": "日志/流量分析",
+      "count": 35,
+      "pct": 53.0
+    },
+    {
+      "role": "安全运营/SOC",
+      "docs": 66,
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "count": 27,
+      "pct": 40.9
+    },
+    {
+      "role": "安全运营/SOC",
+      "docs": 66,
+      "skill_id": "S07",
+      "skill": "应急响应/事件处置",
+      "count": 26,
+      "pct": 39.4
+    },
+    {
+      "role": "安全运营/SOC",
+      "docs": 66,
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "count": 26,
+      "pct": 39.4
+    },
+    {
+      "role": "安全运营/SOC",
+      "docs": 66,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 24,
+      "pct": 36.4
+    },
+    {
+      "role": "安全运营/SOC",
+      "docs": 66,
+      "skill_id": "S01",
+      "skill": "渗透测试/红队",
+      "count": 22,
+      "pct": 33.3
+    },
+    {
+      "role": "安全运营/SOC",
+      "docs": 66,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 21,
+      "pct": 31.8
+    },
+    {
+      "role": "安全运营/SOC",
+      "docs": 66,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 20,
+      "pct": 30.3
+    },
+    {
+      "role": "数据安全/隐私",
+      "docs": 3,
+      "skill_id": "S24",
+      "skill": "数据库/SQL",
+      "count": 2,
+      "pct": 66.7
+    },
+    {
+      "role": "数据安全/隐私",
+      "docs": 3,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 2,
+      "pct": 66.7
+    },
+    {
+      "role": "数据安全/隐私",
+      "docs": 3,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "数据安全/隐私",
+      "docs": 3,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "数据安全/隐私",
+      "docs": 3,
+      "skill_id": "S15",
+      "skill": "数据安全/隐私",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "数据安全/隐私",
+      "docs": 3,
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "数据安全/隐私",
+      "docs": 3,
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "数据安全/隐私",
+      "docs": 3,
+      "skill_id": "S10",
+      "skill": "安全开发/工具研发",
+      "count": 1,
+      "pct": 33.3
+    },
+    {
+      "role": "渗透测试/红队",
+      "docs": 35,
+      "skill_id": "S02",
+      "skill": "漏洞挖掘/利用",
+      "count": 21,
+      "pct": 60.0
+    },
+    {
+      "role": "渗透测试/红队",
+      "docs": 35,
+      "skill_id": "S01",
+      "skill": "渗透测试/红队",
+      "count": 20,
+      "pct": 57.1
+    },
+    {
+      "role": "渗透测试/红队",
+      "docs": 35,
+      "skill_id": "S06",
+      "skill": "日志/流量分析",
+      "count": 18,
+      "pct": 51.4
+    },
+    {
+      "role": "渗透测试/红队",
+      "docs": 35,
+      "skill_id": "S03",
+      "skill": "代码审计",
+      "count": 12,
+      "pct": 34.3
+    },
+    {
+      "role": "渗透测试/红队",
+      "docs": 35,
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "count": 11,
+      "pct": 31.4
+    },
+    {
+      "role": "渗透测试/红队",
+      "docs": 35,
+      "skill_id": "S07",
+      "skill": "应急响应/事件处置",
+      "count": 10,
+      "pct": 28.6
+    },
+    {
+      "role": "渗透测试/红队",
+      "docs": 35,
+      "skill_id": "S08",
+      "skill": "威胁情报/样本分析",
+      "count": 9,
+      "pct": 25.7
+    },
+    {
+      "role": "渗透测试/红队",
+      "docs": 35,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 9,
+      "pct": 25.7
+    },
+    {
+      "role": "网络工程/网络运维",
+      "docs": 28,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "count": 11,
+      "pct": 39.3
+    },
+    {
+      "role": "网络工程/网络运维",
+      "docs": 28,
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "count": 10,
+      "pct": 35.7
+    },
+    {
+      "role": "网络工程/网络运维",
+      "docs": 28,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "count": 10,
+      "pct": 35.7
+    },
+    {
+      "role": "网络工程/网络运维",
+      "docs": 28,
+      "skill_id": "S01",
+      "skill": "渗透测试/红队",
+      "count": 9,
+      "pct": 32.1
+    },
+    {
+      "role": "网络工程/网络运维",
+      "docs": 28,
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "count": 8,
+      "pct": 28.6
+    },
+    {
+      "role": "网络工程/网络运维",
+      "docs": 28,
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "count": 8,
+      "pct": 28.6
+    },
+    {
+      "role": "网络工程/网络运维",
+      "docs": 28,
+      "skill_id": "S03",
+      "skill": "代码审计",
+      "count": 8,
+      "pct": 28.6
+    },
+    {
+      "role": "网络工程/网络运维",
+      "docs": 28,
+      "skill_id": "S06",
+      "skill": "日志/流量分析",
+      "count": 7,
+      "pct": 25.0
+    }
+  ],
+  "skill_clusters": [
+    {
+      "cluster": 0,
+      "skill_id": "S01",
+      "skill": "渗透测试/红队"
+    },
+    {
+      "cluster": 0,
+      "skill_id": "S02",
+      "skill": "漏洞挖掘/利用"
+    },
+    {
+      "cluster": 0,
+      "skill_id": "S03",
+      "skill": "代码审计"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S04",
+      "skill": "攻防演练/红蓝对抗"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S05",
+      "skill": "安全运营/SOC"
+    },
+    {
+      "cluster": 0,
+      "skill_id": "S06",
+      "skill": "日志/流量分析"
+    },
+    {
+      "cluster": 0,
+      "skill_id": "S07",
+      "skill": "应急响应/事件处置"
+    },
+    {
+      "cluster": 0,
+      "skill_id": "S08",
+      "skill": "威胁情报/样本分析"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S09",
+      "skill": "安全设备运营"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S10",
+      "skill": "安全开发/工具研发"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S11",
+      "skill": "安全测试/测评"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S12",
+      "skill": "应用安全/SDL"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S13",
+      "skill": "Web安全"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S14",
+      "skill": "云安全/容器"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S15",
+      "skill": "数据安全/隐私"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S16",
+      "skill": "等保/合规"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S17",
+      "skill": "风险评估"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S18",
+      "skill": "安全咨询/售前"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S19",
+      "skill": "安全架构/体系"
+    },
+    {
+      "cluster": 4,
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换"
+    },
+    {
+      "cluster": 1,
+      "skill_id": "S21",
+      "skill": "Linux/操作系统"
+    },
+    {
+      "cluster": 1,
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S23",
+      "skill": "Java/Go/C/C++ 等开发"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S24",
+      "skill": "数据库/SQL"
+    },
+    {
+      "cluster": 3,
+      "skill_id": "S25",
+      "skill": "密码学/加密"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S26",
+      "skill": "AI/大模型安全"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S27",
+      "skill": "安全自动化/SOAR/DevSecOps"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S28",
+      "skill": "身份认证/访问控制/零信任"
+    },
+    {
+      "cluster": 3,
+      "skill_id": "S29",
+      "skill": "系统/网络运维"
+    },
+    {
+      "cluster": 2,
+      "skill_id": "S30",
+      "skill": "安全培训/安全意识"
+    }
+  ],
+  "jd_cluster_k": 3,
+  "jd_cluster_silhouette": 0.118,
+  "target_role": "安全运营/SOC",
+  "target_definition": "title matches 安全运营|安全运维|安全监控|安全值守|安全分析|SOC",
+  "target_docs": 24,
+  "target_requirements": {
+    "docs": 24,
+    "degree": {
+      "本科及以上": 11,
+      "不限": 7,
+      "硕士及以上": 3,
+      "专科及以上": 3
+    },
+    "experience": {
+      "未说明": 17,
+      "0年": 6,
+      "3年": 1
+    },
+    "certifications": [
+      [
+        "CISP",
+        2
+      ],
+      [
+        "NISP",
+        1
+      ],
+      [
+        "CISP-PTE",
+        1
+      ],
+      [
+        "SECURITY+",
+        1
+      ],
+      [
+        "CCNP",
+        1
+      ],
+      [
+        "HCIP",
+        1
+      ],
+      [
+        "信息安全工程师",
+        1
+      ],
+      [
+        "软考",
+        1
+      ]
+    ],
+    "shift_work_docs": 5,
+    "shift_work_pct": 20.8,
+    "ai_text_pct": 4.2,
+    "internship_pct": 12.5,
+    "top_skills": [
+      {
+        "skill_id": "S22",
+        "skill": "Python/Shell 脚本",
+        "docs": 14,
+        "pct": 58.3
+      },
+      {
+        "skill_id": "S06",
+        "skill": "日志/流量分析",
+        "docs": 12,
+        "pct": 50.0
+      },
+      {
+        "skill_id": "S21",
+        "skill": "Linux/操作系统",
+        "docs": 12,
+        "pct": 50.0
+      },
+      {
+        "skill_id": "S20",
+        "skill": "网络协议/路由交换",
+        "docs": 11,
+        "pct": 45.8
+      },
+      {
+        "skill_id": "S07",
+        "skill": "应急响应/事件处置",
+        "docs": 9,
+        "pct": 37.5
+      },
+      {
+        "skill_id": "S29",
+        "skill": "系统/网络运维",
+        "docs": 7,
+        "pct": 29.2
+      },
+      {
+        "skill_id": "S25",
+        "skill": "密码学/加密",
+        "docs": 6,
+        "pct": 25.0
+      },
+      {
+        "skill_id": "S08",
+        "skill": "威胁情报/样本分析",
+        "docs": 5,
+        "pct": 20.8
+      },
+      {
+        "skill_id": "S05",
+        "skill": "安全运营/SOC",
+        "docs": 5,
+        "pct": 20.8
+      },
+      {
+        "skill_id": "S02",
+        "skill": "漏洞挖掘/利用",
+        "docs": 5,
+        "pct": 20.8
+      }
+    ]
+  },
+  "regex_skill_frequency_top10": [
+    {
+      "skill_id": "S22",
+      "skill": "Python/Shell 脚本",
+      "regex_docs": 57,
+      "regex_pct": 28.1
+    },
+    {
+      "skill_id": "S25",
+      "skill": "密码学/加密",
+      "regex_docs": 10,
+      "regex_pct": 4.9
+    },
+    {
+      "skill_id": "S06",
+      "skill": "日志/流量分析",
+      "regex_docs": 36,
+      "regex_pct": 17.7
+    },
+    {
+      "skill_id": "S20",
+      "skill": "网络协议/路由交换",
+      "regex_docs": 94,
+      "regex_pct": 46.3
+    },
+    {
+      "skill_id": "S21",
+      "skill": "Linux/操作系统",
+      "regex_docs": 56,
+      "regex_pct": 27.6
+    },
+    {
+      "skill_id": "S01",
+      "skill": "渗透测试/红队",
+      "regex_docs": 86,
+      "regex_pct": 42.4
+    },
+    {
+      "skill_id": "S29",
+      "skill": "系统/网络运维",
+      "regex_docs": 68,
+      "regex_pct": 33.5
+    },
+    {
+      "skill_id": "S02",
+      "skill": "漏洞挖掘/利用",
+      "regex_docs": 114,
+      "regex_pct": 56.2
+    },
+    {
+      "skill_id": "S07",
+      "skill": "应急响应/事件处置",
+      "regex_docs": 68,
+      "regex_pct": 33.5
+    },
+    {
+      "skill_id": "S03",
+      "skill": "代码审计",
+      "regex_docs": 26,
+      "regex_pct": 12.8
+    }
+  ]
+}

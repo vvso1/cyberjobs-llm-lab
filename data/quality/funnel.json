@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-12-28T03:17:42+00:00",
+  "funnel": {
+    "candidates_collected": 775,
+    "detail_ok": 562,
+    "description_ge_60": 552,
+    "rejected_title_or_short": 223,
+    "rejected_relevance": 107,
+    "rejected_non_cyber_context": 58,
+    "evidence_passed": 387,
+    "exact_duplicates": 150,
+    "near_duplicates": 34,
+    "final_docs": 203
+  },
+  "rejections": {
+    "security_low_evidence": 91,
+    "description_too_short": 10,
+    "functional_safety": 15,
+    "ehs_safety": 43,
+    "network_low_evidence": 16
+  },
+  "residual_pii": {
+    "email": 0,
+    "phone": 0,
+    "url": 0,
+    "own_employer": 0,
+    "third_party_brand_mentions": 162
+  },
+  "public_fields": [
+    "doc_id",
+    "track",
+    "title",
+    "description",
+    "province",
+    "degree",
+    "salary_min_k",
+    "salary_max_k",
+    "salary_text",
+    "publish_date",
+    "update_date",
+    "source_platform",
+    "is_internship",
+    "description_chars",
+    "near_dup_group_size"
+  ],
+  "near_duplicate_groups": [
+    {
+      "group_size": 2,
+      "kept_hash": "e5cccf2befe6"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "cbb4783842e3"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "64335362e8dd"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "bf7a313c5bf0"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "5ccdd3e8c58c"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "8d3908c54b7d"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "894af9285d09"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "e615d84c7f66"
+    },
+    {
+      "group_size": 3,
+      "kept_hash": "9494b2de1b78"
+    },
+    {
+      "group_size": 3,
+      "kept_hash": "49c4b597fc81"
+    },
+    {
+      "group_size": 4,
+      "kept_hash": "ccad0a791e64"
+    },
+    {
+      "group_size": 4,
+      "kept_hash": "b41c7cc5465c"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "e68480dd603f"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "23402792417b"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "07fff6adfd7e"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "3fca872148f7"
+    },
+    {
+      "group_size": 3,
+      "kept_hash": "9d3efd5043e7"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "ecd14e6d1239"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "b88d260c567d"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "30936f9aef0d"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "3966d97daeae"
+    },
+    {
+      "group_size": 4,
+      "kept_hash": "a95786b7c746"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "423757d45f42"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "e15cf593bfa5"
+    },
+    {
+      "group_size": 2,
+      "kept_hash": "6fc37fc43c70"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-28T03:17:42+00:00",
+  "replacements": {
+    "url": 28,
+    "employer": 20,
+    "email": 3,
+    "phone": 4
+  },
+  "residual_checks": {
+    "email": 0,
+    "phone": 0,
+    "url": 0,
+    "own_employer": 0,
+    "third_party_brand_mentions": 162
+  },
+  "rules": {
+    "employer": "exact employer / conservative brand-core replacement",
+    "email": "regex -> [邮箱已脱敏]",
+    "phone": "mobile, landline, ID-like number -> [电话已脱敏]",
+    "url": "http(s) and www -> [链接已移除]",
+    "contact_labels": "value after 联系人/电话/微信/邮箱/地址 -> placeholder"
+  },
+  "published_private_fields": [
+    "job_id",
+    "employer",
+    "source_type"
+  ]
+}

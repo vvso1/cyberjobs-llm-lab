@@ -1,0 +1,4 @@
+﻿method,accuracy,correct,total
+llm,0.425,17,40
+regex,0.425,17,40
+llm_1_5b,0.425,17,40

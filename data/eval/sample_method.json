@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-12-28T03:17:42+00:00",
+  "seed": 20261227,
+  "method": "stratified simple random sample by track",
+  "population": 203,
+  "population_track_counts": {
+    "security": 188,
+    "network": 15
+  },
+  "target": {
+    "security": 30,
+    "network": 10,
+    "total": 40
+  },
+  "actual": {
+    "security": 30,
+    "network": 10
+  },
+  "sort": "doc_id",
+  "sampling_note": "Sample is drawn with Python random.Random(seed); no model output was consulted."
+}
