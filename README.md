@@ -17,7 +17,8 @@
 
 | 想了解 | 打开 |
 |---|---|
-| 完整中文分析报告（方法、评测、岗位、路径、参考文献） | [reports/report.md](reports/report.md) |
+| 完整中文分析报告（Word，含 10 张图与完整参考文献） | [reports/大模型时代网络安全岗位研究_分析报告.docx](reports/大模型时代网络安全岗位研究_分析报告.docx) |
+| 完整中文分析报告（Markdown 源） | [reports/report.md](reports/report.md) |
 | 可视化 | [reports/figures/](reports/figures/)（10 张） |
 | 公开数据集 | [data/clean/jobs.jsonl](data/clean/jobs.jsonl) / [jobs.csv](data/clean/jobs.csv) |
 | 金标与标注协议 | [data/eval/gold_annotations.jsonl](data/eval/gold_annotations.jsonl) / [docs/annotation_protocol.md](docs/annotation_protocol.md) |
@@ -48,6 +49,7 @@ python src/make_sample.py
 python src/evaluate.py
 python src/analyze.py
 python src/make_figures.py
+python scripts/build_report_docx.py
 python tools/validate.py
 ```
 

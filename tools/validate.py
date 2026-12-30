@@ -80,6 +80,8 @@ def main() -> None:
         errors.append("Missing README.md")
     if not (ROOT / "reports/report.md").exists():
         errors.append("Missing reports/report.md")
+    if not (ROOT / "reports/大模型时代网络安全岗位研究_分析报告.docx").exists():
+        errors.append("Missing Word report")
 
     if errors:
         print("FAILED")

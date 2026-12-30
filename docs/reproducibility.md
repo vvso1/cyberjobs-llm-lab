@@ -96,10 +96,12 @@ python src/evaluate.py
 ```powershell
 python src/analyze.py
 python src/make_figures.py
+python scripts/build_report_docx.py
 ```
 
 - `src/analyze.py` 产出 `reports/summary_stats.json`、`reports/jobs_with_features.jsonl`、`reports/tables/*.csv`。
 - `src/make_figures.py` 产出 `reports/figures/*.png`。
+- `scripts/build_report_docx.py` 将 `reports/report.md` 转为 `reports/大模型时代网络安全岗位研究_分析报告.docx`；需要 `python-docx`（已列入依赖）。
 - 聚类：JD 用 30 维技能二值向量做 KMeans（k=3–7，按 silhouette 选 k，限制每簇 ≥ 8 条且最大簇 ≤ 60%）；技能簇用 Ward 层次聚类（n=5）处理 30×203 的技能-文档矩阵；所有参数与候选表写入 `reports/tables/jd_cluster_model.json`。技能簇会保留一个“泛安全”大簇，报告将其作为 3B 输出过宽的负面证据。
 - 注意：目标岗位画像使用标题关键词定义的 24 条 SOC/运营岗子集，不使用 3B 的 role 预测；这样可以避免模型角色误分影响画像。模型角色分布仍作为实验对象报告。
 

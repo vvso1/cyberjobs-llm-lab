@@ -109,7 +109,27 @@
 
 ## 4. 结果：模型、规则与技能结构
 
-### 4.1 抽取评测
+### 4.1 技能统计与岗位方向
+
+203 条 JD 上，3B 抽取的 Top 10 硬技能为：Python/Shell 39.9%、密码学/加密 38.4%、日志/流量分析 36.9%、网络协议/路由交换 35.0%、Linux 33.5%、渗透测试/红队 32.5%、系统/网络运维 32.0%、漏洞挖掘/利用 27.6%、应急响应 23.2%、代码审计 21.7%；平均每条 JD 只有 4.44 个技能（金标平均 6.375），反映召回偏低。与正则对照，最刺眼的是 S25 密码学：模型 38.4% vs 正则 4.9%（+33.5 个百分点），S06 日志 36.9% vs 17.7%（+19.2），而 S02 漏洞 27.6% vs 56.2%（−28.6）、S01 渗透 32.5% vs 42.4%、S07 应急 23.2% vs 33.5%。这不是“技能需求突然变了”，而是 3B 的抽取偏差。因此本文用模型输出回答“模型测得什么”，但**不把其频率当作岗位需求真值**；技能频率与目标岗位画像主要采用正则/词典基线 + 人工复核。
+
+模型单标签方向分布为：安全运营/SOC 66（32.5%）、渗透测试/红队 35（17.2%）、网络工程/网络运维 28（13.8%）、安全运维/系统运维 27（13.3%）、安全研发/应用安全 19（9.4%）、其他 13、AI 安全 6、安全测试/测评 3、数据安全/隐私 3、安全咨询/售前 2、安全研究/漏洞 1。作为对照，只依据标题的稳健口径为：其他 88、安全运维/系统运维 27、渗透测试/红队 19、网络工程/网络运维 15、安全运营/SOC 10、AI 安全 9、安全研发/应用安全 9 等。3B 把“安全运营/SOC”从标题口径的 10 条放大到 66 条，且金标 7 条 R03 被判成 R02；这说明模型角色分类不能直接用于岗位市场占比。本文因此用标题口径定义目标 SOC 子集（24 条），并在文中始终披露这一选择。
+
+![图 1　岗位方向分布](figures/fig01_role_distribution.png)
+
+![图 2　Top 16 硬技能：模型 vs 正则](figures/fig02_skill_frequency.png)
+
+![图 3　安全类与网络类 JD 的技能画像](figures/fig03_track_skill_heatmap.png)
+
+### 4.2 AI/大模型信号
+
+以“大模型/LLM/AIGC/提示词注入/模型安全/AI 安全/智能体安全”为关键词，203 条中 29 条（14.3%）出现 AI 信号；3B 的 `ai_related` 为 34 条（16.7%）。两者的接近说明“AI 安全”已经进入招聘文本，但比例仍低。按轨道：安全类 15.4%（29/188），网络类 0/15；按模型方向：AI 安全 6/6（100%），安全研发/应用安全 36.8%（文本），安全咨询/售前 50%（1/2），安全运营/SOC 0%（0/66），渗透测试 8.6%（3/35），安全运维/系统运维 3.7%（1/27）。目标 SOC 子集中只有 1/24（4.2%）提到 AI/LLM 安全。
+
+这支持一个克制的判断：**当前样本中的 AI 安全需求是“新兴增量”，主要集中在 AI 安全、安全研发和咨询类岗位；SOC 岗位仍以传统基本功为主。** 如果把“会用 AI 工具”或“AI 赋能安全”算作 AI 安全，会严重高估市场；本文的 `ai_related` 评测（precision 0.50）也验证了这一混淆。因此学习路径把 AI 作为阶段 3 的差异化能力，而不是阶段 1 的准入条件。
+
+![图 4　“大模型时代”的 AI 安全信号](figures/fig04_ai_signal.png)
+
+### 4.3 抽取评测
 
 | 方法 | micro P | micro R | micro F1 | macro F1 | TP/FP/FN |
 |---|---:|---:|---:|---:|---:|
@@ -125,6 +145,10 @@
 
 **角色与 AI 标记**：3B、1.5B、正则的岗位方向准确率都为 42.5%（17/40），但错误结构不同。3B 把 7 条金标“安全运维/系统运维”判成“安全运营/SOC”，这是它把 SOC 类目过度泛化的直接证据；正则则把多类岗位判成“渗透测试/红队”。`ai_related` 金标有 4 个 true；3B 判了 8 个 true，TP=4/FP=4/FN=0，precision 0.50、recall 1.00、F1 0.667、accuracy 0.90：它抓到了全部正例，但把 4 个非 AI 安全岗位误判为 AI 相关。
 
+![图 5　40 条金标上的技能抽取评测](figures/fig05_eval_metrics.png)
+
+![图 6　标签级 F1（按金标支持数取 Top 16）](figures/fig06_eval_per_label.png)
+
 **误差从哪里来**：
 
 1. **泛化过度（precision 损失）**：3B 把“相关能力”当作“直接技能”。S25 密码学/加密金标 5 条、模型预测 17 条（FP=13，precision 0.235）；S21 Linux 预测 20 条（FP=11）；S22 Python/Shell 预测 19 条（FP=11）；S26 AI/大模型安全金标 4 条、预测 9 条（FP=6）。模型尤其容易把“AI for security（用 AI 做安全）”和“security for AI（保护 AI）”混在一起，也会把一般研发/运维语境里的“Linux、Python、密码学”当成岗位核心要求。
@@ -135,21 +159,7 @@
 
 这也解释了为什么本文的目标岗位画像和技能统计采用“标题口径 + 正则/词典基线 + 人工排查”，而把 3B 输出主要用于模型评估与对照。
 
-**AI 相关标记**：金标 4/40 为 true；3B 判了 8/40 为 true，TP=4、FP=4、FN=0、precision 0.50、recall 1.00、F1 0.667、accuracy 0.90。它找回了所有明确提到 AI/LLM 安全的样本，但把“使用 AI 工具/用 AI 赋能安全”误判为“AI 安全”。所以本文在岗位画像中使用 `ai_related` 时只作为线索，并用关键词 + 人工标注对照；不把它当作硬门槛。
-
-### 4.2 技能统计与岗位方向
-
-203 条 JD 上，3B 抽取的 Top 10 硬技能为：Python/Shell 39.9%、密码学/加密 38.4%、日志/流量分析 36.9%、网络协议/路由交换 35.0%、Linux 33.5%、渗透测试/红队 32.5%、系统/网络运维 32.0%、漏洞挖掘/利用 27.6%、应急响应 23.2%、代码审计 21.7%；平均每条 JD 只有 4.44 个技能（金标平均 6.375），反映召回偏低。与正则对照，最刺眼的是 S25 密码学：模型 38.4% vs 正则 4.9%（+33.5 个百分点），S06 日志 36.9% vs 17.7%（+19.2），而 S02 漏洞 27.6% vs 56.2%（−28.6）、S01 渗透 32.5% vs 42.4%、S07 应急 23.2% vs 33.5%。这不是“技能需求突然变了”，而是 3B 的抽取偏差。因此本文用模型输出回答“模型测得什么”，但**不把其频率当作岗位需求真值**；技能频率与目标岗位画像主要采用正则/词典基线 + 人工复核。
-
-模型单标签方向分布为：安全运营/SOC 66（32.5%）、渗透测试/红队 35（17.2%）、网络工程/网络运维 28（13.8%）、安全运维/系统运维 27（13.3%）、安全研发/应用安全 19（9.4%）、其他 13、AI 安全 6、安全测试/测评 3、数据安全/隐私 3、安全咨询/售前 2、安全研究/漏洞 1。作为对照，只依据标题的稳健口径为：其他 88、安全运维/系统运维 27、渗透测试/红队 19、网络工程/网络运维 15、安全运营/SOC 10、AI 安全 9、安全研发/应用安全 9 等。3B 把“安全运营/SOC”从标题口径的 10 条放大到 66 条，且金标 7 条 R03 被判成 R02；这说明模型角色分类不能直接用于岗位市场占比。本文因此用标题口径定义目标 SOC 子集（24 条），并在文中始终披露这一选择。
-
-![图 1　岗位方向分布](figures/fig01_role_distribution.png)
-
-![图 2　Top 16 硬技能：模型 vs 正则](figures/fig02_skill_frequency.png)
-
-![图 3　安全类与网络类 JD 的技能画像](figures/fig03_track_skill_heatmap.png)
-
-### 4.3 技能共现与聚类
+### 4.4 技能共现与聚类
 
 以 3B 的 30 维技能二值向量做 KMeans，k=3–7 中按 silhouette 选 k=3（silhouette≈0.118，整体很低，只能视为探索性）：
 - **JC1（64 条，31.5%）**：Python 100%、Linux 65.6%、密码学 46.9%、系统/网络运维 43.8%、开发语言 31.2%、网络协议 28.1%、AI 安全 28.1%——偏“通用研发/运维”；
@@ -161,14 +171,6 @@
 ![图 7　JD 技能画像簇](figures/fig07_jd_clusters.png)
 
 ![图 8　Top 15 技能共现网络](figures/fig08_skill_cooccurrence.png)
-
-### 4.4 AI/大模型信号
-
-以“大模型/LLM/AIGC/提示词注入/模型安全/AI 安全/智能体安全”为关键词，203 条中 29 条（14.3%）出现 AI 信号；3B 的 `ai_related` 为 34 条（16.7%）。两者的接近说明“AI 安全”已经进入招聘文本，但比例仍低。按轨道：安全类 15.4%（29/188），网络类 0/15；按模型方向：AI 安全 6/6（100%），安全研发/应用安全 36.8%（文本），安全咨询/售前 50%（1/2），安全运营/SOC 0%（0/66），渗透测试 8.6%（3/35），安全运维/系统运维 3.7%（1/27）。目标 SOC 子集中只有 1/24（4.2%）提到 AI/LLM 安全。
-
-这支持一个克制的判断：**当前样本中的 AI 安全需求是“新兴增量”，主要集中在 AI 安全、安全研发和咨询类岗位；SOC 岗位仍以传统基本功为主。** 如果把“会用 AI 工具”或“AI 赋能安全”算作 AI 安全，会严重高估市场；本文的 `ai_related` 评测（precision 0.50）也验证了这一混淆。因此学习路径把 AI 作为阶段 3 的差异化能力，而不是阶段 1 的准入条件。
-
-![图 4　“大模型时代”的 AI 安全信号](figures/fig04_ai_signal.png)
 
 ### 4.5 学历、经验、薪资与地区（描述性）
 
@@ -281,9 +283,33 @@
 
 ## 参考文献
 
-见 [`docs/references.md`](../docs/references.md) 与 [`docs/references.bib`](../docs/references.bib)。正文引用编号：
+完整文献如下；机器可读版本见 [`docs/references.md`](../docs/references.md) 与 [`docs/references.bib`](../docs/references.bib)。
 
-[1] NCSS 公开职位信息；[2] Qwen2.5 技术报告；[3] Qwen2.5-3B-Instruct 模型卡；[4] Qwen2.5-1.5B-Instruct 模型卡；[5] llama.cpp；[6] OWASP Top 10 for LLM Applications 2025；[7] OWASP ASVS；[8] NIST AI RMF 1.0；[9] NIST AI 600-1；[10] NIST CSF 2.0；[11] NIST SP 800-61r3；[12] NIST SP 800-181r1；[13] NIST SP 800-207；[14] MITRE ATT&CK；[15] Greshake et al. 2023；[16] scikit-learn；[17] Efron & Tibshirani；[18] MacQueen；[19] Salton & Buckley；[20] 网络安全法；[21] 数据安全法；[22] 个人信息保护法；[23] 生成式人工智能服务管理暂行办法；[24] GB/T 22239—2019；[25] OWASP Top 10:2021。
+1. 国家大学生就业服务平台（NCSS）. 职位信息 [EB/OL]. <https://www.ncss.cn/student/jobs/index.html>（采集时间：2026-12-27）.
+2. Qwen Team. Qwen2.5 Technical Report [R/OL]. arXiv:2412.15115, 2024. <https://arxiv.org/abs/2412.15115>.
+3. Qwen. Qwen2.5-3B-Instruct [EB/OL]. Hugging Face Model Card, 2024. <https://huggingface.co/Qwen/Qwen2.5-3B-Instruct>.
+4. Qwen. Qwen2.5-1.5B-Instruct [EB/OL]. Hugging Face Model Card, 2024. <https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct>.
+5. ggml-org. llama.cpp: LLM inference in C/C++ [CP/OL]. <https://github.com/ggml-org/llama.cpp>.
+6. OWASP GenAI Security Project. OWASP Top 10 for LLM Applications 2025 [R/OL]. <https://genai.owasp.org/resource/owasp-top-10-for-llm-applications-2025/>.
+7. OWASP. OWASP Application Security Verification Standard (ASVS) [S/OL]. <https://owasp.org/www-project-application-security-verification-standard/>.
+8. NIST. Artificial Intelligence Risk Management Framework (AI RMF 1.0): NIST AI 100-1 [S/OL]. 2023. <https://doi.org/10.6028/NIST.AI.100-1>.
+9. NIST. Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile: NIST AI 600-1 [S/OL]. 2024. <https://doi.org/10.6028/NIST.AI.600-1>.
+10. NIST. The NIST Cybersecurity Framework (CSF) 2.0: NIST CSWP 29 [S/OL]. 2024. <https://doi.org/10.6028/NIST.CSWP.29>.
+11. NIST. Incident Response Recommendations and Considerations for Cybersecurity Risk Management: NIST SP 800-61 Rev. 3 [S/OL]. 2025. <https://doi.org/10.6028/NIST.SP.800-61r3>.
+12. NIST. Workforce Framework for Cybersecurity (NICE Framework): NIST SP 800-181 Rev. 1 [S/OL]. 2020. <https://doi.org/10.6028/NIST.SP.800-181r1>.
+13. NIST. Zero Trust Architecture: NIST SP 800-207 [S/OL]. 2020. <https://doi.org/10.6028/NIST.SP.800-207>.
+14. MITRE. MITRE ATT&CK® [DB/OL]. <https://attack.mitre.org/>.
+15. Greshake K, Abdelnabi S, Mishra S, et al. Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection [C/OL]. arXiv:2302.12173, 2023. <https://arxiv.org/abs/2302.12173>.
+16. Pedregosa F, Varoquaux G, Gramfort A, et al. Scikit-learn: Machine Learning in Python [J]. Journal of Machine Learning Research, 2011, 12: 2825–2830. <https://jmlr.org/papers/v12/pedregosa11a.html>.
+17. Efron B, Tibshirani R J. An Introduction to the Bootstrap [M]. New York: Chapman & Hall, 1993.
+18. MacQueen J. Some Methods for Classification and Analysis of Multivariate Observations [C]. Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability, 1967: 281–297.
+19. Salton G, Buckley C. Term-weighting approaches in automatic text retrieval [J]. Information Processing & Management, 1988, 24(5): 513–523.
+20. 全国人民代表大会常务委员会. 中华人民共和国网络安全法 [Z]. 2016（2025年修正）.
+21. 全国人民代表大会常务委员会. 中华人民共和国数据安全法 [Z]. 2021.
+22. 全国人民代表大会常务委员会. 中华人民共和国个人信息保护法 [Z]. 2021.
+23. 国家互联网信息办公室, 国家发展和改革委员会, 教育部, 等. 生成式人工智能服务管理暂行办法 [Z]. 2023.
+24. 国家市场监督管理总局, 国家标准化管理委员会. 信息安全技术 网络安全等级保护基本要求: GB/T 22239—2019 [S]. 2019.
+25. OWASP. OWASP Top 10:2021 [R/OL]. <https://owasp.org/Top10/>.
 
 ---
 
